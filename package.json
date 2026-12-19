@@ -5,9 +5,13 @@
   "type": "module",
   "scripts": {
     "start": "npm run build && node server/index.js",
+    "start:server": "node server/index.js",
     "dev": "concurrently -k \"node --watch server/index.js\" \"vite\"",
     "build": "vite build",
     "test": "node --test server/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "dependencies": {
     "express": "^4.21.2",
